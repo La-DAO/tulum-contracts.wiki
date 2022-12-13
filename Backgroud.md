@@ -7,6 +7,7 @@ It is the step to follow with Web3, we already have all the technologies develop
 work within its ecosystem. The On-Chain functions are technologically and financially
 proven, it is time to take these functions Off-Chain, so that people can have these
 benefits.
+
 In a place where the tools can allow us a transparency that consumers have never
 experienced. Being able to be aware, without illegible clauses, available to everyone.
 Not only the exhibition, but the language of communication is something that is also a
@@ -15,6 +16,7 @@ Also complying with the corresponding regulations, a task that becomes titanic. 
 Fiat world is not ready like the Web 3 world to have no borders. A world without
 jurisdiction, something that even for the most fervent believers of all potential, is still
 something beyond discussion.
+
 For this reason, for this project, the real estate tokenization must start in reverse of a
 “traditional” Crypto project. You have to see how technology adapts to FIAT needs,
 when normally it is for the other side. We must fill the options with the technology that
@@ -30,6 +32,7 @@ Web 3 is not the future, it is the reality. Big players, with a great economic i
 aware that this is here to stay. If there is a long way to go, especially due to the lack of
 integration with everyday activities on a day-to-day basis. A problem that financial
 products already have.
+
 DeFi is already a real component of global finance. It is not only because of the
 economic value it provides, but because of the possibilities that are missing. According
 to data from the World Bank, it is necessary to offer financial services. DeFi solves this,
