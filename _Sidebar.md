@@ -1,5 +1,5 @@
 ### Protocol
-* [Background](Backgroud)
+* [Background](Background)
 * [Whitepaper](Whitepaper)
 * [Smart Contract Architecture](Smart-Contract-Architecture)
 ### Smart Contracts
