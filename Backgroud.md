@@ -1,7 +1,7 @@
 
 
-One of the opportunities of Web 3, besides decentralization is democratization. The
-immediacy together with security, allows situations such as investing to be something
+One of the opportunities of Web 3, besides decentralization is democratization. 
+The immediacy together with security, allows situations such as investing to be something
 within everyone's reach. Including investing in projects as complex as real estate.
 It is the step to follow with Web3, we already have all the technologies developed to
 work within its ecosystem. The On-Chain functions are technologically and financially
