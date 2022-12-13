@@ -4,7 +4,7 @@ real estate development team (Project Owner) and the users that want to acquire 
 properties (Product Buyer), the contracts live in the Ethereum blockchain. We decided
 this for the security that this blockchain provides and the growing ecosystem that
 supports it.
-![Architecture](https://bafkreigkpp5o7fevqtb3u26lvxflk3zxlngxbrwij37dnf6vtc3bpucfim.ipfs.nftstorage.link/)
+![Architecture](https://bafkreiey44it5gkcbi2qxpkbubb2j5vy2v2ta2pdhrlessnmtyz5lf4ztu.ipfs.nftstorage.link/)
 The Project Factory can create new escrowed projects where all relevant parameters are
 set, this is what we use each time a new tokenization project. The escrow project allows
 supporters to provide the necessary funds that are needed by the Project Owner to
